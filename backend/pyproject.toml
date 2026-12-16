@@ -1,0 +1,32 @@
+[project]
+name = "student-project-proposal-advisor"
+version = "1.0.0"
+description = "Multi-agent AI system for evaluating, checking feasibility, reviewing, and improving student project proposals."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.12",
+    "sqlalchemy>=2.0.35",
+    "psycopg[binary]>=3.2.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.5.0",
+    "python-jose[cryptography]>=3.3.0",
+    "pypdf>=5.0.0",
+    "python-docx>=1.1.2",
+    "reportlab>=4.2.5",
+    "langchain>=0.3.7",
+    "langchain-core>=0.3.15",
+    "langchain-community>=0.3.5",
+    "langchain-google-genai>=2.0.4",
+    "langchain-openai>=0.2.6",
+    "langgraph>=0.2.45",
+    "scikit-learn>=1.5.2",
+    "numpy>=1.26.4",
+    "httpx>=0.27.2",
+    "pytest>=8.3.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
