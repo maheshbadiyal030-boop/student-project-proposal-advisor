@@ -159,7 +159,7 @@ SEED_RESOURCES = [
         "cost_limit": "$0",
         "location": "Public Online Repositories",
         "alternative_suggestions": None,
-        "keywords": ["dataset", "kaggle", "huggingface", "uci", "arxiv", "openstreetmap", "public dataset", "open data", "csv"],
+        "keywords": ["dataset", "kaggle", "huggingface", "uci", "arxiv", "openstreetmap", "openweather", "weather", "public dataset", "open data", "csv"],
     },
     {
         "code": "RES-DS-02",
